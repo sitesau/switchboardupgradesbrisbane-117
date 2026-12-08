@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1119,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesbrisbane-117",
+  "project": "switchboard-upgrade-brisbane-materials-compared-db2416cbb1733ac",
+  "parent_t1_ref": "switchboardupgradesbrisbane-158",
+  "node_role": "feeder",
+  "money_target": "switchboardupgradesbrisbane.au",
+  "primary_kw": "switchboard upgrade brisbane materials compared",
+  "intended_url": "https://aumedia.neocities.org/switchboard-upgrade-brisbane-materials-compared-db2416cbb1733ac/",
+  "tier": "T2",
+  "writeback_nonce": "7b549344d2687822",
+  "links": [
+    {
+      "target_url": "http://switchboard-upgrade-brisbane-council-and-approvals-9ddc76a6212b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "switchboard upgrade brisbane council and approvals explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
